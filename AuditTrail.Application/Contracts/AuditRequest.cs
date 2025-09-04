@@ -8,7 +8,7 @@ namespace AuditTrail.Application.Contracts
         public AuditAction Action { get; set; }
         public string EntityName { get; set; } = default!;
         public string UserId { get; set; } = default!;
-        public JsonElement? Before { get; set; }   // 👈 was object?
-        public JsonElement? After { get; set; }    // 👈 was object?
+        public JsonElement? Before { get; set; }  
+        public JsonElement? After { get; set; }   
     }
 }
