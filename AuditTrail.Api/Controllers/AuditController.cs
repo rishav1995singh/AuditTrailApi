@@ -95,6 +95,7 @@ namespace AuditTrail.Api.Controllers
 
             var response = new AuditResponse
             {
+                Id = record.Id,
                 EntityName = record.EntityName,
                 UserId = record.UserId,
                 Action = record.Action,

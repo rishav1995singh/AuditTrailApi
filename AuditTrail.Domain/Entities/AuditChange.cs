@@ -9,7 +9,6 @@ namespace AuditTrail.Domain.Entities
         public Guid AuditRecordId { get; set; }
 
 
-        // e.g. "Address.City" or "Items[2].Price"
         public string Path { get; set; } = default!;
 
 
